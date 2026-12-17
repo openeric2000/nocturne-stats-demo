@@ -1,0 +1,1 @@
+NS_NOW(null);
